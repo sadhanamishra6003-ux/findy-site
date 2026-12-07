@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="cuelinks-verification" content="VERIFY-CL-9RRWGLMV">
+<title>findy · better clothes, better prices</title>
+<meta name="description" content="findy compares 50+ Indian clothing brands on price, fabric and fit, and sends you the best finds in your size on Telegram. Free.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #faf8f4; --card: #ffffff; --ink: #1d1b18; --muted: #6b665e; --line: #e7e2d9;
+    --tape: #ffd84d; --save: #1f8a4c;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #14130f; --card: #1d1b17; --ink: #f2efe8; --muted: #a39d92; --line: #2e2b25; --save: #4cc27f; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.6 "Plus Jakarta Sans", system-ui, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 48px 16px 64px; }
+  .logo { font-weight: 800; font-size: 22px; letter-spacing: -0.02em; }
+  .logo span { background: var(--tape); color: #1d1b18; padding: 0 6px; border-radius: 4px; }
+  h1 { font-size: clamp(32px, 7vw, 48px); line-height: 1.1; letter-spacing: -0.03em; margin: 40px 0 16px; }
+  .lead { font-size: 18px; color: var(--muted); max-width: 560px; }
+  .cta { display: inline-block; margin: 28px 0 8px; background: var(--ink); color: var(--bg); text-decoration: none;
+         font-weight: 600; padding: 14px 22px; border-radius: 12px; }
+  .note { font-size: 14px; color: var(--muted); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; margin: 48px 0; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 18px; }
+  .card b { display: block; margin-bottom: 4px; }
+  .card p { margin: 0; color: var(--muted); font-size: 15px; }
+  h2 { font-size: 20px; margin: 40px 0 8px; }
+  .save { color: var(--save); font-weight: 600; }
+  footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--line); font-size: 14px; color: var(--muted); }
+  a { color: inherit; }
+</style>
+</head>
+<body>
+<main>
+  <div class="logo"><span>findy</span></div>
+
+  <h1>Better clothes.<br>Better prices.<br>Less scrolling.</h1>
+  <p class="lead">findy tracks 50+ Indian clothing brands every night and shows you the best finds in your size,
+    judged on fabric, real price history and fit. Not just whatever is on sale.</p>
+  <a class="cta" href="https://t.me/Findy_DealsBot">Start on Telegram →</a>
+  <div class="note">Free. Four taps to set up. No app to install.</div>
+
+  <div class="grid">
+    <div class="card"><b>🔎 Find</b><p>Type what you want, like “navy linen shirt under 3000”, and get the best 3: closest match, best value, best quality.</p></div>
+    <div class="card"><b>🧵 Fabric first</b><p>Every pick shows what it's made of, so you know linen from a “linen-look” blend.</p></div>
+    <div class="card"><b>📉 Real deals</b><p>We record prices daily, so “60% off” is checked against what it usually costs.</p></div>
+    <div class="card"><b>💾 Price-drop alerts</b><p>Save anything. We'll message you when it gets cheaper in your size.</p></div>
+  </div>
+
+  <h2>How findy earns</h2>
+  <p>Some links to stores are affiliate links: if you buy, the store may pay us a small commission, at
+    <span class="save">no extra cost to you</span>. It never changes what we recommend or the order we show things in.
+    Brands that don't pay us are shown exactly the same way.</p>
+
+  <h2>Your data</h2>
+  <p>We store only what you tell the bot (size, budget, style) and your 👍/👎, to improve your picks.
+    No passwords, no payment details, no selling data. Send <b>/settings</b> to change your answers, or ask the bot
+    to delete everything.</p>
+
+  <footer>
+    findy · made in India · questions or brand partnerships: message <a href="https://t.me/Findy_DealsBot">@Findy_DealsBot</a>
+  </footer>
+</main>
+</body>
+</html>
